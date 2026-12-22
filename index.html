@@ -8,7 +8,7 @@
     <title>Metehan Çelebi — Computer Engineering Student</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <style>
       :root {
         color-scheme: dark;
@@ -20,7 +20,6 @@
         --muted: rgba(245, 247, 244, .54);
         --line: rgba(245, 247, 244, .11);
         --mono: "Space Mono", monospace;
-        --pixel: "Press Start 2P", monospace;
         font-family: "DM Sans", sans-serif;
         scroll-behavior: smooth;
         scroll-padding-top: 76px;
@@ -42,12 +41,13 @@
         inset: 0;
         background: url("./public/images/portfolio/digital-logic-background.svg") center top / 1600px 1100px repeat;
         content: "";
-        opacity: .18;
+        opacity: .12;
         pointer-events: none;
       }
       body > main, body > footer { position: relative; z-index: 1; }
       a { color: inherit; text-decoration: none; }
       button { font: inherit; }
+      :focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
       .container { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
       .pixel-grid {
         position: absolute;
@@ -125,14 +125,16 @@
       }
       .status i { width: 7px; height: 7px; background: var(--green); box-shadow: 0 0 0 5px rgba(134,239,172,.12); animation: blink 1.8s steps(2,end) infinite; }
       h1 {
-        margin: 28px 0 24px;
-        font-size: clamp(56px, 9.5vw, 128px);
-        line-height: .9;
-        letter-spacing: -.09em;
-        text-shadow: 5px 5px 0 rgba(134,239,172,.13);
+        max-width: 760px;
+        margin: 26px 0 22px;
+        font-size: clamp(64px, 8.5vw, 112px);
+        font-weight: 800;
+        line-height: .94;
+        letter-spacing: -.075em;
+        text-shadow: 3px 3px 0 rgba(134,239,172,.11);
       }
       h1 span { color: var(--green); }
-      .intro { max-width: 610px; margin: 0; color: var(--muted); font: 14px/1.9 var(--mono); }
+      .intro { max-width: 610px; margin: 0; color: rgba(245,247,244,.68); font: 16px/1.8 "DM Sans", sans-serif; }
       .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
       .pixel-button {
         display: inline-flex;
@@ -142,7 +144,8 @@
         padding: 0 18px;
         border: 1px solid rgba(255,255,255,.2);
         box-shadow: 4px 4px 0 rgba(0,0,0,.4);
-        font: 10px var(--pixel);
+        font: 700 10px var(--mono);
+        letter-spacing: .06em;
         transition: transform .18s ease, box-shadow .18s ease, color .18s ease, background .18s ease;
       }
       .pixel-button:hover { transform: translate(-2px,-2px); box-shadow: 6px 6px 0 rgba(134,239,172,.2); }
@@ -161,15 +164,15 @@
       .terminal-dots i:nth-child(3) { opacity: .2; }
       .terminal pre { margin: 20px 0 4px; color: rgba(255,255,255,.6); font: 12px/2 var(--mono); white-space: pre-wrap; }
       .terminal b { color: var(--green); font-weight: 400; }
-      .ticker { overflow: hidden; padding: 13px 0; border-block: 1px solid rgba(134,239,172,.3); background: var(--green); color: #101710; white-space: nowrap; }
-      .ticker-track { display: flex; width: max-content; will-change: transform; animation: ticker-left 24s linear infinite normal; font: 700 11px var(--mono); letter-spacing: .13em; }
+      .ticker { overflow: hidden; padding: 11px 0; border-block: 1px solid rgba(134,239,172,.32); background: rgba(134,239,172,.07); color: var(--green-soft); white-space: nowrap; }
+      .ticker-track { display: flex; width: max-content; will-change: transform; animation: ticker-left 24s linear infinite normal; font: 700 10px var(--mono); letter-spacing: .12em; }
       .ticker-group { display: flex; flex: 0 0 auto; }
       .ticker-group span { flex: 0 0 auto; padding-right: 32px; }
 
       .section { padding: 112px 0; scroll-margin-top: 76px; }
       .section.alt { border-block: 1px solid var(--line); background: rgba(255,255,255,.012); }
       .section-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 64px; }
-      .eyebrow { margin: 0; color: var(--green); font: 9px/1.8 var(--pixel); letter-spacing: .12em; }
+      .eyebrow { margin: 0; color: var(--green); font: 700 10px/1.8 var(--mono); letter-spacing: .14em; }
       .section-title { margin: 16px 0 0; font-size: clamp(38px, 5vw, 64px); font-weight: 800; line-height: .98; letter-spacing: -.065em; }
       .about-lede { max-width: 760px; margin: 0; color: rgba(255,255,255,.84); font-size: clamp(21px, 3vw, 36px); line-height: 1.38; letter-spacing: -.04em; }
       .education-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 1px; margin-top: 32px; border: 1px solid var(--line); background: var(--line); }
@@ -269,7 +272,7 @@
         .hero { padding: 130px 0 76px; }
         .ticker-track { animation-duration: 16s; }
         .hero-content { grid-template-columns: 1fr; }
-        h1 { font-size: clamp(54px,15vw,90px); }
+        h1 { font-size: clamp(52px,11vw,78px); }
         .terminal { display: none; }
         .section { padding: 76px 0; }
         .section-grid { grid-template-columns: 1fr; gap: 30px; }
@@ -330,7 +333,7 @@
         <div class="container hero-content">
           <div class="reveal">
             <div class="status"><i></i> SUMMER 2027 / INTERNSHIP</div>
-            <h1>METEHAN<br><span>ÇELEBI</span></h1>
+            <h1>Metehan<br><span>Çelebi</span></h1>
             <p class="intro">Computer engineering student building software one system at a time. Interested in software development, cybersecurity and artificial intelligence.</p>
             <div class="hero-actions">
               <a class="pixel-button primary" href="#projects">VIEW PROJECTS</a>
@@ -386,22 +389,22 @@
           <div class="skills-heading reveal"><p class="eyebrow">02 / TOOLCHAIN</p><h2 class="section-title">WHAT I WORK WITH</h2></div>
           <div class="skills-grid">
             <article class="skill-card reveal">
-              <div class="skill-card-top"><span class="skill-index">01 / LANGUAGES</span><span class="skill-status"><i></i> IN PROGRESS</span></div>
+              <div class="skill-card-top"><span class="skill-index">01 / LANGUAGES</span><span class="skill-status"><i></i> CORE TOPICS</span></div>
               <div class="skill-visual visual-languages" aria-hidden="true"><div class="visual-grid"></div><span class="glyph">Py</span><span class="glyph-alt">JAVA</span><i class="pixel p1"></i><i class="pixel p2"></i><i class="pixel p3"></i></div>
               <div class="skill-copy"><h3>Programming languages</h3><p>Writing small applications, exercises and course projects while strengthening programming fundamentals.</p><div class="skill-tags"><span>Python</span><span>Java</span></div></div>
             </article>
             <article class="skill-card reveal">
-              <div class="skill-card-top"><span class="skill-index">02 / FOUNDATIONS</span><span class="skill-status"><i></i> IN PROGRESS</span></div>
+              <div class="skill-card-top"><span class="skill-index">02 / FOUNDATIONS</span><span class="skill-status"><i></i> CORE TOPICS</span></div>
               <div class="skill-visual visual-foundations" aria-hidden="true"><div class="visual-grid"></div><span class="glyph">OOP</span><span class="glyph-alt">DSA</span><i class="pixel p1"></i><i class="pixel p2"></i><i class="pixel p3"></i></div>
               <div class="skill-copy"><h3>Computer science</h3><p>Working through object-oriented design, core data structures and algorithmic problem solving.</p><div class="skill-tags"><span>OOP</span><span>Data structures</span><span>Algorithms</span></div></div>
             </article>
             <article class="skill-card reveal">
-              <div class="skill-card-top"><span class="skill-index">03 / WEB BASICS</span><span class="skill-status"><i></i> IN PROGRESS</span></div>
+              <div class="skill-card-top"><span class="skill-index">03 / WEB BASICS</span><span class="skill-status"><i></i> CORE TOPICS</span></div>
               <div class="skill-visual visual-web" aria-hidden="true"><div class="visual-grid"></div><span class="glyph">&lt;&gt;</span><span class="glyph-alt">WEB</span><i class="pixel p1"></i><i class="pixel p2"></i><i class="pixel p3"></i></div>
               <div class="skill-copy"><h3>Web fundamentals</h3><p>Building responsive page layouts and learning the building blocks of the web.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
             </article>
             <article class="skill-card reveal">
-              <div class="skill-card-top"><span class="skill-index">04 / WORKFLOW</span><span class="skill-status"><i></i> IN PROGRESS</span></div>
+              <div class="skill-card-top"><span class="skill-index">04 / WORKFLOW</span><span class="skill-status"><i></i> CORE TOPICS</span></div>
               <div class="skill-visual visual-systems" aria-hidden="true"><div class="visual-grid"></div><span class="glyph">git</span><span class="glyph-alt">CPU</span><i class="pixel p1"></i><i class="pixel p2"></i><i class="pixel p3"></i></div>
               <div class="skill-copy"><h3>Tools & systems</h3><p>Using version control in project work and exploring how computer systems fit together.</p><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Computer architecture</span></div></div>
             </article>
@@ -451,7 +454,7 @@
 
       <section class="section">
         <div class="container">
-          <div class="cta reveal"><div class="cta-content"><div><p class="eyebrow">NEXT STEP</p><h2>READY TO BUILD SOMETHING REAL.</h2></div><a class="pixel-button primary" href="https://github.com/metehancelebi0" target="_blank" rel="noreferrer">OPEN GITHUB ↗</a></div></div>
+          <div class="cta reveal"><div class="cta-content"><div><p class="eyebrow">NEXT STEP</p><h2>READY TO BUILD RELIABLE SOFTWARE.</h2></div><a class="pixel-button primary" href="https://github.com/metehancelebi0" target="_blank" rel="noreferrer">OPEN GITHUB ↗</a></div></div>
         </div>
       </section>
     </main>
