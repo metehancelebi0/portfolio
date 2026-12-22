@@ -1,6 +1,6 @@
 # Metehan Çelebi — Developer Portfolio
 
-A responsive pixel-inspired developer portfolio for Metehan Çelebi, built with Astro and Tailwind CSS.
+A responsive, pixel-inspired portfolio built as a standalone HTML page with inline CSS and JavaScript.
 
 ## Highlights
 
@@ -10,15 +10,6 @@ A responsive pixel-inspired developer portfolio for Metehan Çelebi, built with 
 - LinkedIn profile link
 - No personal portrait or private contact details
 
-## Development
+## Run locally
 
-```bash
-npm install
-npm run dev
-```
-
-## Production
-
-```bash
-npm run build
-```
+Open `index.html` in a browser or serve the repository root with any static HTTP server. No build step or package installation is required.
