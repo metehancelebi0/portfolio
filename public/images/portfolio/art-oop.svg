@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#fff" stroke-opacity=".07"/></pattern><linearGradient id="b" x2="1" y2="1"><stop stop-color="#1a261e"/><stop offset="1" stop-color="#101411"/></linearGradient></defs>
+  <path fill="url(#b)" d="M0 0h900v520H0z"/><path fill="url(#g)" d="M0 0h900v520H0z"/>
+  <text x="44" y="66" fill="#86efac" font-family="monospace" font-size="15" letter-spacing="3">OBJECT / RELATIONSHIP MAP</text>
+  <g stroke="#86efac" stroke-width="2" stroke-dasharray="6 7"><path d="M450 195v58M450 253H245v55m205-55v55m0-55h205v55"/></g>
+  <g fill="#111a14" stroke="#86efac" stroke-width="2">
+    <rect x="337" y="112" width="226" height="84"/><rect x="140" y="308" width="210" height="104"/>
+    <rect x="345" y="308" width="210" height="104"/><rect x="555" y="308" width="210" height="104"/>
+  </g>
+  <g fill="#86efac" font-family="monospace" font-size="15" font-weight="700">
+    <text x="399" y="160">BaseClass</text><text x="190" y="357">Child A</text><text x="393" y="357">Child B</text><text x="603" y="357">Child C</text>
+  </g>
+  <g fill="#fff" fill-opacity=".4" font-family="monospace" font-size="11">
+    <text x="170" y="384">inherits · overrides</text><text x="376" y="384">encapsulates state</text><text x="595" y="384">polymorphic call</text>
+  </g>
+  <g fill="#86efac"><rect x="363" y="132" width="9" height="9"/><rect x="363" y="150" width="9" height="9"/><rect x="363" y="168" width="9" height="9"/></g>
+  <text x="44" y="476" fill="#fff" fill-opacity=".45" font-family="monospace" font-size="13">ABSTRACTION · INHERITANCE · POLYMORPHISM</text>
+</svg>

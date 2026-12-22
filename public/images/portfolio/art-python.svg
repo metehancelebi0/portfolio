@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#fff" stroke-opacity=".07"/></pattern><linearGradient id="b" x2="1" y2="1"><stop stop-color="#19251d"/><stop offset="1" stop-color="#101411"/></linearGradient></defs>
+  <path fill="url(#b)" d="M0 0h900v520H0z"/><path fill="url(#g)" d="M0 0h900v520H0z"/>
+  <text x="44" y="66" fill="#86efac" font-family="monospace" font-size="15" letter-spacing="3">PYTHON / CONTROL FLOW</text>
+  <g stroke="#86efac" stroke-width="2">
+    <path d="M450 112 532 190 450 268 368 190z" fill="#86efac" fill-opacity=".12"/>
+    <rect x="157" y="154" width="150" height="72" fill="#111a14"/><rect x="593" y="154" width="150" height="72" fill="#111a14"/>
+    <rect x="368" y="344" width="164" height="70" fill="#111a14"/>
+    <path d="M307 190h61m164 0h61M450 268v76" stroke-dasharray="6 7"/>
+  </g>
+  <g fill="#86efac" font-family="monospace" font-size="15"><text x="418" y="196">if / else</text><text x="193" y="197">FUNCTION</text><text x="639" y="197">OUTPUT</text><text x="409" y="386">REPEAT</text></g>
+  <g fill="#fff" fill-opacity=".35" font-family="monospace" font-size="12"><text x="442" y="220">condition?</text><text x="410" y="438">loop · test · improve</text></g>
+  <text x="44" y="476" fill="#fff" fill-opacity=".45" font-family="monospace" font-size="13">DATA TYPES · FUNCTIONS · PROBLEM SOLVING</text>
+</svg>

@@ -2,11 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 
 const projects = [
-  { id: '01', title: 'Computer Architecture Lab', tag: 'SYSTEMS', description: 'Digital logic, CPU design, cache controller, MMU and DMA storage architecture from the ground up.', url: 'https://github.com/metehancelebi0/Computer-Architecture-Lab', language: 'Digital logic' },
-  { id: '02', title: 'Data Structures & Algorithms', tag: 'PYTHON', description: 'A growing collection of implementations, algorithm exercises and coding challenges focused on complexity.', url: 'https://github.com/metehancelebi0/Data_Structures_and_Algorithms', language: 'Python' },
-  { id: '03', title: 'Python Object-Oriented Programming', tag: 'PYTHON', description: 'Classes, objects, encapsulation, inheritance, polymorphism and abstraction with practical examples.', url: 'https://github.com/metehancelebi0/Python-Object-Oriented-Programming', language: 'Python' },
-  { id: '04', title: 'Java Workspace', tag: 'JAVA', description: 'Java exercises and mini projects exploring core concepts, object-oriented design and problem solving.', url: 'https://github.com/metehancelebi0/java-workspace', language: 'Java' },
-  { id: '05', title: 'Core Python Fundamentals', tag: 'PYTHON', description: 'Control structures, functions, data types and programming exercises for strong foundations.', url: 'https://github.com/metehancelebi0/Core-Python-Fundamentals---Practice', language: 'Python' },
+  { id: '01', title: 'Computer Architecture Lab', tag: 'SYSTEMS', description: 'Digital logic, CPU design, cache controller, MMU and DMA storage architecture from the ground up.', url: 'https://github.com/metehancelebi0/Computer-Architecture-Lab', language: 'Digital logic', image: '/images/portfolio/art-architecture.svg' },
+  { id: '02', title: 'Data Structures & Algorithms', tag: 'PYTHON', description: 'A growing collection of implementations, algorithm exercises and coding challenges focused on complexity.', url: 'https://github.com/metehancelebi0/Data_Structures_and_Algorithms', language: 'Python', image: '/images/portfolio/art-algorithms.svg' },
+  { id: '03', title: 'Python Object-Oriented Programming', tag: 'PYTHON', description: 'Classes, objects, encapsulation, inheritance, polymorphism and abstraction with practical examples.', url: 'https://github.com/metehancelebi0/Python-Object-Oriented-Programming', language: 'Python', image: '/images/portfolio/art-oop.svg' },
+  { id: '04', title: 'Java Workspace', tag: 'JAVA', description: 'Java exercises and mini projects exploring core concepts, object-oriented design and problem solving.', url: 'https://github.com/metehancelebi0/java-workspace', language: 'Java', image: '/images/portfolio/art-java.svg' },
+  { id: '05', title: 'Core Python Fundamentals', tag: 'PYTHON', description: 'Control structures, functions, data types and programming exercises for strong foundations.', url: 'https://github.com/metehancelebi0/Core-Python-Fundamentals---Practice', language: 'Python', image: '/images/portfolio/art-python.svg' },
 ];
 
 const stack = ['Python', 'Java', 'OOP', 'Data Structures', 'Algorithms', 'Git', 'GitHub', 'HTML', 'CSS', 'JavaScript'];
@@ -118,15 +118,20 @@ const stack = ['Python', 'Java', 'OOP', 'Data Structures', 'Algorithms', 'Git', 
           </div>
           <a href="https://github.com/metehancelebi0" target="_blank" rel="noreferrer" class="hidden font-mono text-xs text-primary hover:underline md:block">ALL REPOSITORIES ↗</a>
         </div>
-        <div class="project-list border-t border-white/10">
-          {projects.map((project) => (
-            <a href={project.url} target="_blank" rel="noreferrer" class="project-row reveal group grid gap-5 border-b border-white/10 py-7 md:grid-cols-[70px_1.15fr_1fr_100px] md:items-center">
-              <span class="font-mono text-xs text-primary">{project.id}</span>
-              <h3 class="text-xl font-black text-white transition-transform duration-300 group-hover:translate-x-2 md:text-3xl">{project.title}</h3>
-              <p class="max-w-lg text-sm leading-6 text-white/45">{project.description}</p>
-              <div class="flex items-center justify-between md:justify-end">
-                <span class="mr-4 hidden font-mono text-[10px] text-primary/70 md:block">{project.language}</span>
-                <span class="project-arrow grid h-10 w-10 place-items-center border border-white/15 text-lg text-white transition-all group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground">↗</span>
+        <div class="project-gallery">
+          {projects.map((project, index) => (
+            <a href={project.url} target="_blank" rel="noreferrer" class:list={["project-card reveal group", index === 0 && "project-card-featured"]}>
+              <div class="project-art">
+                <img src={project.image} alt={`${project.title} pixel-art illustration`} loading="lazy" />
+                <span class="project-number">{project.id} / {project.tag}</span>
+                <span class="project-open" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-copy">
+                <div>
+                  <h3>{project.title}</h3>
+                  <p>{project.description}</p>
+                </div>
+                <span class="project-language">{project.language}</span>
               </div>
             </a>
           ))}

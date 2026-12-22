@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" fill="none">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#d7ffe4" stroke-opacity=".08"/></pattern>
+    <linearGradient id="bg" x1="140" y1="50" x2="1090" y2="620" gradientUnits="userSpaceOnUse"><stop stop-color="#17251d"/><stop offset="1" stop-color="#0b100d"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v650H0z"/><path fill="url(#grid)" d="M0 0h1200v650H0z"/>
+  <circle cx="605" cy="320" r="155" fill="#86efac" fill-opacity=".08" filter="url(#glow)"/>
+  <g stroke="#86efac" stroke-width="3" stroke-linecap="square">
+    <path d="M242 324h111m494 0h111M600 174v74m0 147v73"/>
+    <path d="M465 258h270v140H465z" fill="#101a13"/>
+    <path d="M510 286h180v84H510z" fill="#86efac" fill-opacity=".12"/>
+    <path d="M548 310h106v36H548z" fill="#86efac" fill-opacity=".2"/>
+    <path d="M286 286h67v76h-67zM847 286h67v76h-67zM566 130h68v44h-68zM566 472h68v44h-68z" fill="#18251c"/>
+    <path d="M308 306v36m557-36v36m-525-18h43m464 0h43M600 204v44m0 147v77"/>
+  </g>
+  <g fill="#86efac">
+    <rect x="525" y="299" width="12" height="12"/><rect x="663" y="299" width="12" height="12"/>
+    <rect x="525" y="343" width="12" height="12"/><rect x="663" y="343" width="12" height="12"/>
+    <rect x="582" y="323" width="12" height="12"/><rect x="606" y="323" width="12" height="12"/>
+  </g>
+  <text x="52" y="82" fill="#86efac" font-family="monospace" font-size="16" letter-spacing="4">SYSTEM / ARCHITECTURE</text>
+  <text x="52" y="598" fill="#f3f5f3" fill-opacity=".48" font-family="monospace" font-size="14">CPU · CACHE · MMU · DMA</text>
+</svg>

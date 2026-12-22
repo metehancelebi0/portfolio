@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" fill="none">
+  <defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#fff" stroke-opacity=".07"/></pattern><linearGradient id="b" x2="1" y2="1"><stop stop-color="#1b2820"/><stop offset="1" stop-color="#101411"/></linearGradient></defs>
+  <path fill="url(#b)" d="M0 0h900v520H0z"/><path fill="url(#g)" d="M0 0h900v520H0z"/>
+  <text x="44" y="66" fill="#86efac" font-family="monospace" font-size="15" letter-spacing="3">SORT / VISUAL TRACE</text>
+  <g fill="#86efac" fill-opacity=".8">
+    <rect x="110" y="310" width="42" height="110"/><rect x="178" y="240" width="42" height="180"/>
+    <rect x="246" y="160" width="42" height="260"/><rect x="314" y="280" width="42" height="140"/>
+    <rect x="382" y="115" width="42" height="305"/><rect x="450" y="215" width="42" height="205"/>
+    <rect x="518" y="185" width="42" height="235"/><rect x="586" y="265" width="42" height="155"/>
+    <rect x="654" y="135" width="42" height="285"/><rect x="722" y="330" width="42" height="90"/>
+  </g>
+  <path d="M100 440h690" stroke="#86efac" stroke-opacity=".35" stroke-width="2"/>
+  <path d="m337 139 66-40 68 55 68-22 69 36 68-56 68 80" stroke="#f4fff6" stroke-opacity=".55" stroke-width="2" stroke-dasharray="5 8"/>
+  <g fill="#f4fff6"><circle cx="337" cy="139" r="5"/><circle cx="403" cy="99" r="5"/><circle cx="471" cy="154" r="5"/><circle cx="539" cy="132" r="5"/><circle cx="608" cy="168" r="5"/><circle cx="676" cy="112" r="5"/><circle cx="744" cy="192" r="5"/></g>
+  <text x="44" y="482" fill="#fff" fill-opacity=".45" font-family="monospace" font-size="13">COMPARE  →  SWAP  →  REPEAT</text>
+</svg>
