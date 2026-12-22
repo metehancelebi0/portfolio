@@ -9,7 +9,12 @@ const projects = [
   { id: '05', title: 'Core Python Fundamentals', tag: 'PYTHON', description: 'Control structures, functions, data types and programming exercises for strong foundations.', url: 'https://github.com/metehancelebi0/Core-Python-Fundamentals---Practice', language: 'Python', image: '/images/portfolio/art-python.svg' },
 ];
 
-const stack = ['Python', 'Java', 'OOP', 'Data Structures', 'Algorithms', 'Git', 'GitHub', 'HTML', 'CSS', 'JavaScript'];
+const skillGroups = [
+  { id: 'languages', number: '01', title: 'Programming languages', glyph: 'Py', glyphAlt: 'Java', description: 'Writing small applications, exercises and course projects while strengthening programming fundamentals.', items: ['Python', 'Java'], footer: 'LANGUAGES' },
+  { id: 'foundations', number: '02', title: 'Computer science', glyph: 'OOP', glyphAlt: 'DSA', description: 'Working through object-oriented design, core data structures and algorithmic problem solving.', items: ['OOP', 'Data structures', 'Algorithms'], footer: 'FOUNDATIONS' },
+  { id: 'web', number: '03', title: 'Web fundamentals', glyph: '<>', glyphAlt: 'WEB', description: 'Building responsive page layouts and learning the building blocks of the web.', items: ['HTML', 'CSS', 'JavaScript'], footer: 'WEB BASICS' },
+  { id: 'systems', number: '04', title: 'Tools & systems', glyph: 'git', glyphAlt: 'CPU', description: 'Using version control in project work and exploring how computer systems fit together.', items: ['Git', 'GitHub', 'Computer architecture'], footer: 'WORKFLOW' },
+];
 ---
 
 <Layout title="Metehan Çelebi — Computer Engineering Student">
@@ -98,12 +103,29 @@ const stack = ['Python', 'Java', 'OOP', 'Data Structures', 'Algorithms', 'Git', 
           <p class="eyebrow">02 / TOOLCHAIN</p>
           <h2 class="mt-4 text-4xl font-black tracking-[-0.05em] text-white md:text-6xl">WHAT I WORK WITH</h2>
         </div>
-        <div class="stack-grid border-l border-t border-white/10">
-          {stack.map((item, index) => (
-            <div class="stack-cell reveal border-b border-r border-white/10" style={`--delay:${index * 35}ms`}>
-              <span class="font-mono text-xs text-primary">0{index + 1}</span>
-              <strong class="mt-12 block text-xl text-white">{item}</strong>
-            </div>
+        <div class="skill-grid">
+          {skillGroups.map((group) => (
+            <article class:list={["skill-card", `skill-card-${group.id}`, "reveal"]}>
+              <div class="skill-card-top">
+                <span class="skill-index">{group.number} / {group.footer}</span>
+                <span class="skill-status" aria-hidden="true"><i></i> IN PROGRESS</span>
+              </div>
+              <div class:list={["skill-visual", `skill-visual-${group.id}`]} aria-hidden="true">
+                <div class="skill-visual-grid"></div>
+                <span class="skill-glyph">{group.glyph}</span>
+                <span class="skill-glyph-alt">{group.glyphAlt}</span>
+                <span class="skill-pixel skill-pixel-a"></span>
+                <span class="skill-pixel skill-pixel-b"></span>
+                <span class="skill-pixel skill-pixel-c"></span>
+              </div>
+              <div class="skill-card-copy">
+                <h3>{group.title}</h3>
+                <p>{group.description}</p>
+                <div class="skill-tags">
+                  {group.items.map((item) => <span>{item}</span>)}
+                </div>
+              </div>
+            </article>
           ))}
         </div>
       </div>

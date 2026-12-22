@@ -265,22 +265,208 @@ body {
   will-change: transform, opacity;
 }
 
-.stack-grid {
+.skill-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem;
 }
 
-.stack-cell {
-  min-height: 190px;
-  padding: 1.5rem;
-  background: rgba(255, 255, 255, 0.012);
-  transition: background 220ms steps(3, end), transform 220ms steps(3, end);
+.skill-card {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  background: linear-gradient(145deg, rgba(255,255,255,.025), transparent 58%), #111410;
+  transition: transform 260ms ease, border-color 260ms ease, box-shadow 260ms ease;
 }
 
-.stack-cell:hover {
-  background: rgba(134, 239, 172, 0.08);
-  transform: translate(-3px, -3px);
-  box-shadow: 3px 3px 0 var(--primary);
+.skill-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(134, 239, 172, 0.48);
+  box-shadow: 6px 6px 0 rgba(134, 239, 172, 0.09);
+}
+
+.skill-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: 1rem 1.1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.skill-index,
+.skill-status {
+  font-family: 'Space Mono', monospace;
+  font-size: .58rem;
+  letter-spacing: .08em;
+}
+
+.skill-index {
+  color: #86efac;
+}
+
+.skill-status {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  color: rgba(255,255,255,.38);
+}
+
+.skill-status i {
+  width: 6px;
+  height: 6px;
+  background: #86efac;
+  box-shadow: 0 0 10px rgba(134,239,172,.55);
+}
+
+.skill-visual {
+  position: relative;
+  display: grid;
+  height: 190px;
+  place-items: center;
+  overflow: hidden;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(ellipse at 50% 70%, rgba(134,239,172,.10), transparent 60%), #10140f;
+}
+
+.skill-visual-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 20px 20px;
+  mask-image: radial-gradient(ellipse at center, black 10%, transparent 78%);
+}
+
+.skill-glyph {
+  position: relative;
+  z-index: 1;
+  color: #d7ffe2;
+  font-family: 'Space Mono', monospace;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -.12em;
+  text-shadow: 4px 4px 0 rgba(134,239,172,.2);
+  transition: transform 350ms steps(5, end), text-shadow 350ms ease;
+}
+
+.skill-card:hover .skill-glyph {
+  transform: translateY(-5px) scale(1.05);
+  text-shadow: 7px 7px 0 rgba(134,239,172,.24);
+}
+
+.skill-glyph-alt {
+  position: absolute;
+  z-index: 1;
+  right: 18%;
+  bottom: 20%;
+  color: rgba(134,239,172,.45);
+  font-family: 'Space Mono', monospace;
+  font-size: .7rem;
+  letter-spacing: .16em;
+}
+
+.skill-pixel {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  background: #86efac;
+  opacity: .7;
+  animation: pixelBlink 2.4s steps(2, end) infinite;
+}
+
+.skill-pixel-a { top: 24%; left: 22%; }
+.skill-pixel-b { right: 25%; top: 28%; animation-delay: .6s; }
+.skill-pixel-c { bottom: 23%; left: 31%; animation-delay: 1.2s; }
+
+.skill-visual-languages .skill-glyph {
+  padding: .15em .35em;
+  border: 1px solid rgba(134,239,172,.38);
+  background: rgba(134,239,172,.07);
+  box-shadow: 8px 8px 0 rgba(134,239,172,.08);
+}
+
+.skill-visual-foundations::before,
+.skill-visual-foundations::after {
+  position: absolute;
+  z-index: 0;
+  content: '';
+  width: 46%;
+  height: 1px;
+  background: rgba(134,239,172,.4);
+  transform: rotate(25deg) translateY(28px);
+}
+
+.skill-visual-foundations::after {
+  transform: rotate(-25deg) translateY(28px);
+}
+
+.skill-visual-foundations .skill-glyph {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  border: 1px solid #86efac;
+  background: #111711;
+  font-size: 1.2rem;
+}
+
+.skill-visual-web .skill-glyph {
+  width: 58%;
+  height: 88px;
+  padding: 1rem;
+  border: 1px solid rgba(134,239,172,.65);
+  background:
+    linear-gradient(#86efac 0 0) 12px 12px / 7px 7px no-repeat,
+    linear-gradient(#86efac 0 0) 26px 12px / 7px 7px no-repeat,
+    linear-gradient(#86efac 0 0) 40px 12px / 7px 7px no-repeat,
+    linear-gradient(rgba(134,239,172,.18) 0 0) 12px 32px / 70% 5px no-repeat,
+    linear-gradient(rgba(134,239,172,.12) 0 0) 12px 48px / 48% 5px no-repeat,
+    rgba(134,239,172,.035);
+  color: transparent;
+  box-shadow: 8px 8px 0 rgba(134,239,172,.10);
+}
+
+.skill-visual-systems .skill-glyph {
+  padding: .65rem .85rem;
+  border: 1px dashed rgba(134,239,172,.55);
+  background: rgba(9,14,10,.88);
+  font-size: 1.75rem;
+}
+
+.skill-card-copy {
+  padding: 1.35rem;
+}
+
+.skill-card-copy h3 {
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -.035em;
+}
+
+.skill-card-copy p {
+  min-height: 4.5rem;
+  margin-top: .55rem;
+  color: rgba(255,255,255,.48);
+  font-size: .8rem;
+  line-height: 1.7;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-top: 1.15rem;
+}
+
+.skill-tags span {
+  padding: .38rem .55rem;
+  border: 1px solid rgba(134,239,172,.19);
+  background: rgba(134,239,172,.045);
+  color: rgba(220,255,230,.78);
+  font-family: 'Space Mono', monospace;
+  font-size: .58rem;
 }
 
 .project-gallery {
@@ -489,18 +675,26 @@ body {
   50% { opacity: 0.35; }
 }
 
+@keyframes pixelBlink {
+  0%, 100% { opacity: .7; transform: scale(1); }
+  50% { opacity: .2; transform: scale(.65); }
+}
+
 @media (min-width: 768px) {
   .section-pad {
     padding-top: 9rem;
     padding-bottom: 9rem;
   }
 
-  .stack-grid {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+  .skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
   }
+}
 
-  .stack-cell {
-    min-height: 220px;
+@media (min-width: 1100px) {
+  .skill-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   .project-gallery {
@@ -548,7 +742,8 @@ body {
   .ticker-track,
   .hero-orb,
   .terminal-card,
-  .status-dot {
+  .status-dot,
+  .skill-pixel {
     animation: none;
   }
   .reveal {
