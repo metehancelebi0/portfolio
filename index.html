@@ -153,8 +153,9 @@
       .terminal pre { margin: 20px 0 4px; color: rgba(255,255,255,.6); font: 12px/2 var(--mono); white-space: pre-wrap; }
       .terminal b { color: var(--green); font-weight: 400; }
       .ticker { overflow: hidden; padding: 13px 0; border-block: 1px solid rgba(134,239,172,.3); background: var(--green); color: #101710; white-space: nowrap; }
-      .ticker-track { display: flex; width: max-content; will-change: transform; animation: ticker-left 12s linear infinite normal; font: 700 11px var(--mono); letter-spacing: .13em; }
-      .ticker-track span { flex: 0 0 auto; padding-right: 32px; }
+      .ticker-track { display: flex; width: max-content; will-change: transform; animation: ticker-left 24s linear infinite normal; font: 700 11px var(--mono); letter-spacing: .13em; }
+      .ticker-group { display: flex; flex: 0 0 auto; }
+      .ticker-group span { flex: 0 0 auto; padding-right: 32px; }
 
       .section { padding: 112px 0; }
       .section.alt { border-block: 1px solid var(--line); background: rgba(255,255,255,.012); }
@@ -259,6 +260,7 @@
         .nav-links.open a { padding: 13px 0; border-bottom: 1px solid var(--line); }
         .nav-links.open a:last-child { border: 0; }
         .hero { padding: 130px 0 76px; }
+        .ticker-track { animation-duration: 16s; }
         .hero-content { grid-template-columns: 1fr; }
         h1 { font-size: clamp(54px,15vw,90px); }
         .terminal { display: none; }
@@ -295,7 +297,7 @@
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
         .reveal { opacity: 1; transform: none; }
-        .ticker-track { animation: ticker-left 12s linear infinite normal !important; }
+        .ticker-track { animation: ticker-left 24s linear infinite normal !important; }
       }
     </style>
   </head>
@@ -343,8 +345,18 @@
 
       <div class="ticker" aria-label="Areas of interest">
         <div class="ticker-track" aria-hidden="true">
-          <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
-          <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+          <div class="ticker-group">
+            <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+            <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+            <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+            <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+          </div>
+          <div class="ticker-group">
+            <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+            <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+            <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+            <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE —</span>
+          </div>
         </div>
       </div>
 
