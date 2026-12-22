@@ -29,11 +29,22 @@
       body {
         margin: 0;
         overflow-x: hidden;
+        isolation: isolate;
         color: var(--ink);
         background:
           radial-gradient(ellipse at 86% 9%, rgba(134, 239, 172, .065), transparent 34rem),
           var(--bg);
       }
+      body::before {
+        position: fixed;
+        z-index: 0;
+        inset: 0;
+        background: url("./public/images/portfolio/digital-logic-background.svg") center top / 1600px 1100px repeat;
+        content: "";
+        opacity: .26;
+        pointer-events: none;
+      }
+      body > main, body > footer { position: relative; z-index: 1; }
       a { color: inherit; text-decoration: none; }
       button { font: inherit; }
       .container { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
@@ -286,6 +297,7 @@
         .cta { padding: 30px 22px; }
         .cta-content { align-items: start; flex-direction: column; }
         .footer-content { align-items: start; flex-direction: column; }
+        body::before { background-size: 1100px 760px; opacity: .2; }
       }
       @media (max-width: 380px) {
         .skills-grid { grid-template-columns: 1fr; }
