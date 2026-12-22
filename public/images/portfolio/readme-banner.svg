@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Metehan Çelebi — Computer Engineering Student</title>
+  <desc id="description">A dark green digital logic inspired banner with circuit traces and a pixel terminal mark.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d110e"/>
+      <stop offset="1" stop-color="#17231a"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#86efac" stroke-opacity=".055"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d110e" stop-opacity=".08"/>
+      <stop offset=".72" stop-color="#0d110e" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#0d110e" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="8" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="8" fill="url(#grid)"/>
+  <g fill="none" stroke="#86efac" stroke-linecap="square" stroke-width="2">
+    <path d="M0 72h150v52h82m968-44h-115v64h-92"/>
+    <path d="M0 293h86v-52h104m1010 67h-151v-58h-82"/>
+    <path d="M218 0v55h62m683 305v-48h76"/>
+    <path d="M1035 0v54h-78m-798 306v-42h72"/>
+    <path d="M825 80h104v38h74m-681 169h-89v-38h-70"/>
+  </g>
+  <g fill="#86efac">
+    <circle cx="232" cy="124" r="4"/>
+    <circle cx="1013" cy="146" r="4"/>
+    <circle cx="190" cy="241" r="4"/>
+    <circle cx="942" cy="251" r="4"/>
+    <circle cx="280" cy="55" r="3"/>
+    <circle cx="957" cy="54" r="3"/>
+  </g>
+  <rect width="1200" height="360" rx="8" fill="url(#fade)"/>
+  <g transform="translate(78 82)">
+    <rect x="5" y="5" width="54" height="54" fill="#86efac" fill-opacity=".12"/>
+    <rect x="0" y="0" width="54" height="54" fill="#111812" stroke="#86efac" stroke-opacity=".72"/>
+    <text x="12" y="37" fill="#86efac" font-family="monospace" font-size="24" font-weight="700">&gt;_</text>
+  </g>
+  <text x="78" y="191" fill="#86efac" font-family="monospace" font-size="13" letter-spacing="3">COMPUTER ENGINEERING · SOFTWARE · SYSTEMS</text>
+  <text x="74" y="253" fill="#f3f5f2" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" letter-spacing="-2">Metehan Çelebi</text>
+  <text x="78" y="294" fill="#b9c3ba" font-family="Arial, Helvetica, sans-serif" font-size="18">Building software one system at a time.</text>
+</svg>
