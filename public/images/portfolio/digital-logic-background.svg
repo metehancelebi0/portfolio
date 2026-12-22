@@ -1,13 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" fill="none">
   <defs>
-    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <filter id="electric-glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
     <g id="and-gate">
       <path d="M0 0H36C72 0 88 16 88 40S72 80 36 80H0V0Z"/>
       <path d="M-25 20H0M-25 60H0M88 40H112"/>
@@ -36,64 +28,25 @@
     <path d="M245 895h-65v82H80m1275-82h65v82h100"/>
   </g>
 
-  <g fill="none" stroke="#e5ffec" stroke-width="3" stroke-linecap="round" stroke-dasharray="4 52" filter="url(#electric-glow)">
+  <g fill="none" stroke="#e5ffec" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 68">
     <path d="M0 170h140v90h165m0 0h95v-70h135m-395 70v105h105m155-105v98h120">
-      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" from="0" to="-71" dur="4.2s" repeatCount="indefinite"/>
     </path>
     <path d="M1600 185h-155v105h-98m-148 0h-110v-68h-84m342 68v110h-88">
-      <animate attributeName="stroke-dashoffset" from="-56" to="0" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" from="-71" to="0" dur="4.8s" repeatCount="indefinite"/>
     </path>
     <path d="M0 700h125v-98h110m165 0h135v108h120m-365-108v-95h-86">
-      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" from="0" to="-71" dur="4.4s" repeatCount="indefinite"/>
     </path>
     <path d="M1600 755h-160v-98h-130m-130 0h-120v-80h-100m350 80v126h-124">
-      <animate attributeName="stroke-dashoffset" from="-56" to="0" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" from="-71" to="0" dur="5s" repeatCount="indefinite"/>
     </path>
     <path d="M0 980h220v-85h120m215 0h120v-94h90">
-      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" from="0" to="-71" dur="4.6s" repeatCount="indefinite"/>
     </path>
     <path d="M1600 1000h-195v-85h-110m-170 0h-110v-80h-102">
-      <animate attributeName="stroke-dashoffset" from="-56" to="0" dur="2.3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dashoffset" from="-71" to="0" dur="5.2s" repeatCount="indefinite"/>
     </path>
-    <path d="M800 0v118m0 158v74m0 168v88m0 156v112m0 110v116">
-      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="3.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M580 0v94h72m348 0h72v-94M505 110h-60v-40h-94m744 0h-94v40h-60">
-      <animate attributeName="stroke-dashoffset" from="-56" to="0" dur="2.7s" repeatCount="indefinite"/>
-    </path>
-    <path d="M70 440h180v-60m1280 60h-180v-60">
-      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="1.9s" repeatCount="indefinite"/>
-    </path>
-    <path d="M245 895h-65v82H80m1275-82h65v82h100">
-      <animate attributeName="stroke-dashoffset" from="-56" to="0" dur="2.5s" repeatCount="indefinite"/>
-    </path>
-    <path d="M270 475h80v-38h70m810-92h-83v-44h-78">
-      <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="2.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M280 825h78v50h114m740-288h104v-55h95">
-      <animate attributeName="stroke-dashoffset" from="-56" to="0" dur="2.9s" repeatCount="indefinite"/>
-    </path>
-  </g>
-
-  <g fill="#f3fff6" filter="url(#electric-glow)">
-    <circle r="4">
-      <animateMotion dur="5.6s" repeatCount="indefinite" path="M0 170h140v90h165h95v-70h135"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="6.2s" repeatCount="indefinite" path="M1600 185h-155v105h-98h-148h-110v-68h-84"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="5.1s" repeatCount="indefinite" path="M0 700h125v-98h110h165h135v108h120"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="6.7s" repeatCount="indefinite" path="M1600 755h-160v-98h-130h-130h-120v-80h-100"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="5.9s" repeatCount="indefinite" path="M580 0v94h72h348h72v-94"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="6.4s" repeatCount="indefinite" path="M245 895h-65v82H80"/>
-    </circle>
   </g>
 
   <g stroke="#86efac" stroke-width="2" stroke-linecap="square" stroke-linejoin="round">
@@ -159,7 +112,7 @@
     <text x="1120" y="984">LOGIC</text>
   </g>
 
-  <g filter="url(#soft-glow)" fill="#86efac">
+  <g fill="#86efac">
     <rect x="302" y="256" width="7" height="7"/><rect x="466" y="186" width="7" height="7"/>
     <rect x="1244" y="286" width="7" height="7"/><rect x="406" y="598" width="7" height="7"/>
     <rect x="1306" y="653" width="7" height="7"/><rect x="796" y="346" width="7" height="7"/>
