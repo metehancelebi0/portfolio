@@ -23,7 +23,7 @@ const Header = () => {
     <header className={`fixed top-0 z-40 w-full transition-all duration-300 ${scrolled ? "border-b border-border bg-background/90 backdrop-blur-xl" : "bg-transparent"}`}>
       <div className="container flex h-20 items-center justify-between px-5">
         <a href="/" className="flex items-center gap-3" aria-label="Metehan Çelebi home">
-          <span className="grid h-10 w-10 place-items-center rounded-full border border-primary/40 bg-primary/10 text-sm font-bold text-primary">MC</span>
+          <span className="pixel-mark grid h-10 w-10 place-items-center border border-primary/50 bg-primary/10 font-mono text-base font-bold text-primary" aria-hidden="true">&gt;_</span>
           <span className="hidden text-sm font-semibold text-white sm:block">Metehan Çelebi</span>
         </a>
         <nav className="hidden items-center gap-7 lg:flex">
