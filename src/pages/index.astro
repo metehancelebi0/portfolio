@@ -1,0 +1,194 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const projects = [
+  { id: '01', title: 'Computer Architecture Lab', tag: 'SYSTEMS', description: 'Digital logic, CPU design, cache controller, MMU and DMA storage architecture from the ground up.', url: 'https://github.com/metehancelebi0/Computer-Architecture-Lab', language: 'Digital logic' },
+  { id: '02', title: 'Data Structures & Algorithms', tag: 'PYTHON', description: 'A growing collection of implementations, algorithm exercises and coding challenges focused on complexity.', url: 'https://github.com/metehancelebi0/Data_Structures_and_Algorithms', language: 'Python' },
+  { id: '03', title: 'Python Object-Oriented Programming', tag: 'PYTHON', description: 'Classes, objects, encapsulation, inheritance, polymorphism and abstraction with practical examples.', url: 'https://github.com/metehancelebi0/Python-Object-Oriented-Programming', language: 'Python' },
+  { id: '04', title: 'Java Workspace', tag: 'JAVA', description: 'Java exercises and mini projects exploring core concepts, object-oriented design and problem solving.', url: 'https://github.com/metehancelebi0/java-workspace', language: 'Java' },
+  { id: '05', title: 'Core Python Fundamentals', tag: 'PYTHON', description: 'Control structures, functions, data types and programming exercises for strong foundations.', url: 'https://github.com/metehancelebi0/Core-Python-Fundamentals---Practice', language: 'Python' },
+];
+
+const stack = ['Python', 'Java', 'OOP', 'Data Structures', 'Algorithms', 'Git', 'GitHub', 'HTML', 'CSS', 'JavaScript'];
+---
+
+<Layout title="Metehan Çelebi — Computer Engineering Student">
+  <main id="top">
+    <section class="hero-section relative overflow-hidden px-5 pb-24 pt-36 md:pb-32 md:pt-44">
+      <div class="pixel-grid absolute inset-0 opacity-35"></div>
+      <div class="hero-orb absolute -right-20 top-32 h-72 w-72 rounded-full"></div>
+      <div class="container relative">
+        <div class="grid items-end gap-12 lg:grid-cols-[1.35fr_.65fr]">
+          <div>
+            <div class="reveal mb-8 inline-flex items-center gap-3 border border-primary/30 bg-primary/5 px-4 py-2 font-mono text-xs text-primary">
+              <span class="status-dot h-2 w-2 bg-primary"></span>
+              SUMMER 2027 / INTERNSHIP
+            </div>
+            <h1 class="reveal reveal-delay-1 pixel-title max-w-5xl text-[clamp(3.25rem,9vw,8.5rem)] leading-[0.86] tracking-[-0.08em] text-white">
+              METEHAN<br /><span class="text-primary">ÇELEBI</span>
+            </h1>
+            <p class="reveal reveal-delay-2 mt-8 max-w-2xl font-mono text-sm leading-7 text-white/60 md:text-base">
+              Computer engineering student building software one system at a time.
+              Interested in software development, cybersecurity and artificial intelligence.
+            </p>
+            <div class="reveal reveal-delay-3 mt-9 flex flex-wrap gap-3">
+              <a href="#projects" class="pixel-button bg-primary px-6 py-4 text-sm font-black text-primary-foreground">VIEW PROJECTS</a>
+              <a href="https://github.com/metehancelebi0" target="_blank" rel="noreferrer" class="pixel-button border border-white/20 px-6 py-4 text-sm font-black text-white hover:border-primary hover:text-primary">GITHUB ↗</a>
+              <a href="https://www.linkedin.com/in/metehancelebi" target="_blank" rel="noreferrer" class="pixel-button border border-white/20 px-6 py-4 text-sm font-black text-white hover:border-primary hover:text-primary">LINKEDIN ↗</a>
+            </div>
+          </div>
+          <div class="reveal reveal-delay-3 hidden lg:block">
+            <div class="terminal-card border border-white/10 bg-card/80 p-5 backdrop-blur">
+              <div class="mb-5 flex items-center justify-between border-b border-white/10 pb-4">
+                <span class="font-mono text-xs text-white/40">student.log</span>
+                <div class="flex gap-2"><i></i><i></i><i></i></div>
+              </div>
+              <pre class="overflow-hidden font-mono text-xs leading-7 text-white/55"><span class="text-primary">class</span> Metehan:
+  focus = [
+    "Software",
+    "Cybersecurity",
+    "AI"
+  ]
+  status = "Building"</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker border-y border-primary/30 bg-primary py-3 text-primary-foreground">
+      <div class="ticker-track font-mono text-xs font-black uppercase tracking-[0.16em]">
+        <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE — </span>
+        <span>PYTHON — JAVA — OOP — DATA STRUCTURES — ALGORITHMS — CYBERSECURITY — ARTIFICIAL INTELLIGENCE — </span>
+      </div>
+    </div>
+
+    <section id="about" class="section-pad px-5">
+      <div class="container">
+        <div class="grid gap-12 lg:grid-cols-[.72fr_1.28fr]">
+          <div class="section-heading">
+            <p class="eyebrow">01 / PROFILE</p>
+            <h2 class="mt-4 text-4xl font-black tracking-[-0.05em] text-white md:text-6xl">CURRENT<br />STATUS</h2>
+          </div>
+          <div class="reveal">
+            <p class="max-w-3xl text-2xl leading-[1.35] tracking-tight text-white/85 md:text-4xl">
+              Second-year computer engineering student turning theory into practical code through
+              coursework, personal projects and continuous experimentation.
+            </p>
+            <div class="mt-10 grid gap-px overflow-hidden border border-white/10 bg-white/10 md:grid-cols-2">
+              <div class="bg-background p-7">
+                <p class="eyebrow">EDUCATION</p>
+                <h3 class="mt-4 text-xl font-bold text-white">Muğla Sıtkı Koçman University</h3>
+                <p class="mt-2 font-mono text-sm text-white/45">B.Sc. Computer Engineering · 2024—2029</p>
+              </div>
+              <div class="bg-background p-7">
+                <p class="eyebrow">CURRENT FOCUS</p>
+                <h3 class="mt-4 text-xl font-bold text-white">Software & Systems</h3>
+                <p class="mt-2 font-mono text-sm text-white/45">Python · Java · Core CS</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-pad border-y border-white/10 px-5">
+      <div class="container">
+        <div class="section-heading mb-12">
+          <p class="eyebrow">02 / TOOLCHAIN</p>
+          <h2 class="mt-4 text-4xl font-black tracking-[-0.05em] text-white md:text-6xl">WHAT I WORK WITH</h2>
+        </div>
+        <div class="stack-grid border-l border-t border-white/10">
+          {stack.map((item, index) => (
+            <div class="stack-cell reveal border-b border-r border-white/10" style={`--delay:${index * 35}ms`}>
+              <span class="font-mono text-xs text-primary">0{index + 1}</span>
+              <strong class="mt-12 block text-xl text-white">{item}</strong>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-pad px-5">
+      <div class="container">
+        <div class="section-heading mb-12 flex items-end justify-between gap-6">
+          <div>
+            <p class="eyebrow">03 / REPOSITORIES</p>
+            <h2 class="mt-4 text-4xl font-black tracking-[-0.05em] text-white md:text-6xl">SELECTED WORK</h2>
+          </div>
+          <a href="https://github.com/metehancelebi0" target="_blank" rel="noreferrer" class="hidden font-mono text-xs text-primary hover:underline md:block">ALL REPOSITORIES ↗</a>
+        </div>
+        <div class="project-list border-t border-white/10">
+          {projects.map((project) => (
+            <a href={project.url} target="_blank" rel="noreferrer" class="project-row reveal group grid gap-5 border-b border-white/10 py-7 md:grid-cols-[70px_1.15fr_1fr_100px] md:items-center">
+              <span class="font-mono text-xs text-primary">{project.id}</span>
+              <h3 class="text-xl font-black text-white transition-transform duration-300 group-hover:translate-x-2 md:text-3xl">{project.title}</h3>
+              <p class="max-w-lg text-sm leading-6 text-white/45">{project.description}</p>
+              <div class="flex items-center justify-between md:justify-end">
+                <span class="mr-4 hidden font-mono text-[10px] text-primary/70 md:block">{project.language}</span>
+                <span class="project-arrow grid h-10 w-10 place-items-center border border-white/15 text-lg text-white transition-all group-hover:border-primary group-hover:bg-primary group-hover:text-primary-foreground">↗</span>
+              </div>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section-pad border-y border-white/10 px-5">
+      <div class="container">
+        <div class="grid gap-12 lg:grid-cols-[.72fr_1.28fr]">
+          <div class="section-heading">
+            <p class="eyebrow">04 / EXPERIENCE</p>
+            <h2 class="mt-4 text-4xl font-black tracking-[-0.05em] text-white md:text-6xl">BEYOND CODE</h2>
+          </div>
+          <div class="experience-list">
+            <article class="experience-item reveal">
+              <time>2026</time>
+              <div><h3>Vice President</h3><p>Computer and Informatics Society (BBT)</p><span>Event planning, team coordination and hosting sessions during Internet Week 2026.</span></div>
+            </article>
+            <article class="experience-item reveal">
+              <time>2026</time>
+              <div><h3>Social Media Coordinator</h3><p>Computer and Informatics Society (BBT)</p><span>Coordinated event announcements and social media content from February to September.</span></div>
+            </article>
+            <article class="experience-item reveal">
+              <time>2026</time>
+              <div><h3>Siber Vatan Program</h3><p>Cybersecurity Training</p><span>Accepted into the cybersecurity training program.</span></div>
+            </article>
+            <article class="experience-item reveal">
+              <time>CERTIFICATIONS</time>
+              <div><h3>Python & Java</h3><p>Python OOP · Java Programming · Introduction to Cybersecurity</p><span>Udemy and BTK Akademi.</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-5 py-24 md:py-32">
+      <div class="container">
+        <div class="cta-panel reveal relative overflow-hidden border border-primary/30 px-7 py-12 md:px-12 md:py-16">
+          <div class="cta-pixels absolute inset-0"></div>
+          <div class="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
+            <div>
+              <p class="eyebrow">NEXT STEP</p>
+              <h2 class="mt-4 max-w-3xl text-4xl font-black tracking-[-0.06em] text-white md:text-7xl">READY TO BUILD SOMETHING REAL.</h2>
+            </div>
+            <a href="https://github.com/metehancelebi0" target="_blank" rel="noreferrer" class="pixel-button shrink-0 bg-primary px-6 py-4 text-sm font-black text-primary-foreground">OPEN GITHUB</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const items = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    items.forEach((item) => observer.observe(item));
+  </script>
+</Layout>
